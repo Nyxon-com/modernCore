@@ -1,4 +1,8 @@
+![modernCore: spawn, homes, warps, kits, chat and moderation for Paper](.github/banner.jpg)
+
 # modernCore
+
+**[Try the commands in your browser](https://nyxon-dun.vercel.app/minecraft#core)**, no download needed.
 
 A modular core for Paper 26.2 (`paper-api` 26.2.build.134, Java 25, version 1.1.3). It covers the everyday server commands: spawn, homes, warps, chat, moderation, kits, sell, portals, and holograms. Commands keep the vanilla names (`/kick`, `/ban`, `/vanish`). There is no `/cmi`-style prefix.
 
@@ -37,7 +41,7 @@ Turn one off with `modules.<id>: false` in `config.yml`. Graves (death, inventor
 ## Build
 
 ```bash
-./gradlew.bat build
+./gradlew build      # gradlew.bat on Windows
 ```
 
 JAR: `build/libs/modernCore-1.1.3.jar`
